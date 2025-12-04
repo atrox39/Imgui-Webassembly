@@ -1,8 +1,8 @@
 imgui.data
 imgui.wasm
 imgui.js
-!public/imgui.data
-!public/imgui.wasm
-!public/imgui.js
+!docs/imgui.data
+!docs/imgui.wasm
+!docs/imgui.js
 .vscode/
 build/
